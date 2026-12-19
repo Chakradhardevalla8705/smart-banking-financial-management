@@ -1,0 +1,6 @@
+com\smartbank\TransactionRepository.class
+com\smartbank\Transaction.class
+com\smartbank\SmartBankingApplication.class
+com\smartbank\BankController.class
+com\smartbank\Budget.class
+com\smartbank\BudgetRepository.class
